@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Live Poll Application",
+  "description": "A sleek and modern polling application that allows users to vote on a predefined question and view the results in real-time. Includes a full test suite for application actions.",
+  "requestFramePermissions": []
+}
